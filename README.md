@@ -512,3 +512,4 @@ full-stack architecture, or making slow systems fast.
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6741d9,100:0b7285&height=120&section=footer" width="100%" alt="">
+
