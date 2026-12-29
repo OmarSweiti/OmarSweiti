@@ -67,12 +67,12 @@ Before this role I shipped Rawi's mobile SDK at **DataKite** and load-tested ent
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OmarSweiti/OmarSweiti/output/cards/stats-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OmarSweiti/OmarSweiti/output/cards/stats-light.svg">
-  <img src="https://raw.githubusercontent.com/OmarSweiti/OmarSweiti/output/cards/stats-dark.svg" width="49%" alt="Towers of blocks counting my contributions in the past year: total, commits, pull requests, issues and new repositories">
+  <img src="https://raw.githubusercontent.com/OmarSweiti/OmarSweiti/output/cards/stats-dark.svg" width="49%" alt="Towers of blocks counting my past year, private work and the bots I set up included: total contributions, commits, pull requests, issues and new repositories">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OmarSweiti/OmarSweiti/output/cards/languages-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OmarSweiti/OmarSweiti/output/cards/languages-light.svg">
-  <img src="https://raw.githubusercontent.com/OmarSweiti/OmarSweiti/output/cards/languages-dark.svg" width="49%" alt="A grid of 100 squares showing the share of each language in my public repositories">
+  <img src="https://raw.githubusercontent.com/OmarSweiti/OmarSweiti/output/cards/languages-dark.svg" width="49%" alt="A grid of 100 squares showing the share of each language across my public and private repositories">
 </picture>
 
 <picture>

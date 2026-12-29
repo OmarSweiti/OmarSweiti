@@ -10,13 +10,16 @@ export const themes = {
     violet: "#b197fc",
     squares: ["#10242b", "#0b4a57", "#0b7285", "#15aabf", "#66d9e8"], // empty to full
     portrait: ["#0d5260", "#0f7f93", "#15aabf", "#66d9e8", "#d6fbff"], // dark hair to bright skin
+    // The languages card names these and adds up the rest as "Other". Neighbours in the card stay easy to
+    // tell apart with colour blindness, so check that again before changing or reordering them.
     languages: {
       TypeScript: "#338ced",
+      Rust: "#e24d8b",
       JavaScript: "#d28e05",
-      CSS: "#9887ef",
-      Python: "#00a888",
-      HTML: "#e76624",
       Dart: "#00a888",
+      Shell: "#e76624",
+      Python: "#9887ef",
+      PHP: "#eb6263",
     },
     other: "#5c7a83",
   },
@@ -32,11 +35,12 @@ export const themes = {
     portrait: ["#07343e", "#0b7285", "#1098ad", "#66d9e8", "#b5eff7"],
     languages: {
       TypeScript: "#257de0",
+      Rust: "#ee7fac",
       JavaScript: "#f2a600",
-      CSS: "#6a4ce2",
-      Python: "#00b894",
-      HTML: "#f47230",
       Dart: "#00b894",
+      Shell: "#f47230",
+      Python: "#6a4ce2",
+      PHP: "#ec4647",
     },
     other: "#7d979e",
   },

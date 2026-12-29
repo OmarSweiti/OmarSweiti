@@ -192,9 +192,11 @@ export function stack(theme, { stack: tools }) {
 
 // --- Stats -------------------------------------------------------------------------------------
 
+const asOf = (s) => new Date(s.privateAsOf).toLocaleDateString("en-US", { timeZone: "UTC", month: "short", day: "numeric", year: "numeric" });
+
 export function stats(theme, config, { stats: s }) {
   const towers = [["Total", s.total], ["Commits", s.commits], ["PRs", s.pullRequests], ["Issues", s.issues], ["Repos", s.repositories]];
-  const [levels, wide, pitch, base] = [9, 3, 20, 304];
+  const [levels, wide, pitch, base] = [9, 3, 20, 282];
   const slot = (HALF - 2 * PAD) / towers.length;
   // Log scale: a linear one would flatten everything next to the largest number.
   const tallest = Math.log1p(Math.max(...towers.map(([, value]) => value)));
@@ -213,9 +215,10 @@ export function stats(theme, config, { stats: s }) {
   return {
     width: HALF,
     height: 380,
-    title: `GitHub contributions in the past year: ${number(s.total)} in total, including private work. Public: ${s.commits} commits, ${s.pullRequests} pull requests, ${s.issues} issues and ${s.repositories} new repositories.`,
-    body: heading(theme, "stats", "contributions, past year") + body
-      + text(PAD, 360, "Total includes private work. Log scale.", { size: 16, fill: theme.muted }),
+    title: `My past year on GitHub, private work included: ${number(s.total)} contributions in total. With the bots I set up: ${number(s.commits)} commits, ${number(s.pullRequests)} pull requests, ${number(s.issues)} issues and ${s.repositories} new repositories.`,
+    body: heading(theme, "stats", "past year, private work included") + body
+      + text(PAD, 340, "Commits, PRs and issues include bots I set up.", { size: 16, fill: theme.muted })
+      + text(PAD, 362, `Private repos as of ${asOf(s)}. Log scale.`, { size: 16, fill: theme.muted }),
   };
 }
 
@@ -228,16 +231,12 @@ function percentages(sizes) {
   shares.forEach((s) => (s.percent = Math.floor(s.exact)));
   const missing = 100 - shares.reduce((a, s) => a + s.percent, 0);
   [...shares].sort((a, b) => (b.exact % 1) - (a.exact % 1)).slice(0, missing).forEach((s) => s.percent++);
-  return shares.filter((s) => s.percent > 0).sort((a, b) => b.exact - a.exact);
+  // "Other" goes last whatever its size, because it is not one language.
+  return shares.filter((s) => s.percent > 0).sort((a, b) => (a.name === "Other") - (b.name === "Other") || b.exact - a.exact);
 }
 
-export function languages(theme, config, { languages: sizes }) {
-  const known = {};
-  for (const [name, size] of Object.entries(sizes)) {
-    const key = theme.languages[name] ? name : "Other";
-    known[key] = (known[key] ?? 0) + size;
-  }
-  const shares = percentages(known);
+export function languages(theme, config, { stats: s, languages: sizes }) {
+  const shares = percentages(sizes);
   const [top, pitch] = [82, 25];
   let filled = 0;
   let grid = "";
@@ -248,18 +247,18 @@ export function languages(theme, config, { languages: sizes }) {
       const cell = filled + n;
       grid += group("pop", cell * 0.025, squares([[PAD + (cell % 10) * pitch, top + Math.floor(cell / 10) * pitch]], 23, color));
     }
-    const y = top + 26 + i * 44;
-    legend += group("slide", filled * 0.025, squares([[330, y - 15]], 17, color)
-      + text(358, y, name, { size: 20, fill: theme.text })
-      + text(HALF - PAD, y, `${percent}%`, { size: 20, weight: 700, fill: theme.text, anchor: "end" }));
+    const y = top + 19 + i * 31;
+    legend += group("slide", filled * 0.025, squares([[330, y - 14]], 16, color)
+      + text(358, y, name, { size: 19, fill: theme.text })
+      + text(HALF - PAD, y, `${percent}%`, { size: 19, weight: 700, fill: theme.text, anchor: "end" }));
     filled += percent;
   });
   return {
     width: HALF,
     height: 380,
-    title: `Languages in my public repositories: ${shares.map((s) => `${s.name} ${s.percent}%`).join(", ")}.`,
-    body: heading(theme, "languages", "public repos, by size") + grid + legend
-      + text(PAD, 360, "Each square is 1% of the code.", { size: 16, fill: theme.muted }),
+    title: `Languages in all my repositories, public and private: ${shares.map((s) => `${s.name} ${s.percent}%`).join(", ")}.`,
+    body: heading(theme, "languages", "public + private repos") + grid + legend
+      + text(PAD, 360, `1 square = 1% of the code. Private as of ${asOf(s)}.`, { size: 16, fill: theme.muted }),
   };
 }
 

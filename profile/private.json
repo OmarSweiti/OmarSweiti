@@ -1,0 +1,17 @@
+{
+  "asOf": "2026-12-29",
+  "commits": 1651,
+  "pullRequests": 874,
+  "issues": 215,
+  "repositories": 18,
+  "languages": {
+    "Other": 854681,
+    "JavaScript": 1593718,
+    "Python": 861046,
+    "Shell": 927763,
+    "Dart": 951396,
+    "TypeScript": 4625198,
+    "Rust": 4573368,
+    "PHP": 643788
+  }
+}

@@ -28,8 +28,11 @@ their host.
   workflow installs no native code.
 - The cards join the existing workflow and `output` branch: a second workflow force-pushing that branch
   would erase the 3D graph.
-- `fetch.mjs` asks only for public repositories. Private work appears only inside the contribution total,
-  which the profile already shows.
+- The workflow counts public repositories live. Private ones come from `profile/private.json`, totals saved by
+  hand, so no token that can read private code is stored in this public repository. The cost is that the
+  private part is only as fresh as its date, which the cards print.
+- Commits, pull requests and issues count every author in my own repositories, forks left out. A check on
+  2026-12-29 found only my account and bots I set up, and the stats card says the bots are included.
 
 ## Consequences
 
