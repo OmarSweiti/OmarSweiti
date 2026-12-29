@@ -6,6 +6,7 @@
     "node": ">=24"
   },
   "scripts": {
+    "private": "node private.mjs",
     "fetch": "node fetch.mjs",
     "render": "node render.mjs",
     "portrait": "node portrait.mjs",
