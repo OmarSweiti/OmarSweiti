@@ -9,3 +9,14 @@ updates:
         patterns: ["*"]
     commit-message:
       prefix: ci
+  - package-ecosystem: npm
+    directory: /profile
+    schedule:
+      interval: monthly
+    cooldown:
+      default-days: 7
+    groups:
+      profile-cards:
+        patterns: ["*"]
+    commit-message:
+      prefix: build
