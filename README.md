@@ -1,6 +1,13 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b7285,100:6741d9&height=200&section=header&text=Omar%20Sweiti&fontSize=50&fontColor=ffffff&fontAlignY=36&desc=Application%20Engineer%20%C2%B7%20Full%20Stack%20Developer%20%C2%B7%20QA%20Engineer&descSize=18&descAlignY=56&animation=fadeIn" width="100%" alt="Omar Sweiti, Application Engineer, Full Stack Developer and QA Engineer">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b7285,100:6741d9&height=120&section=header" width="100%" alt="">
+
+<!-- The cards are drawn by profile/render.mjs and published daily to the output branch. Edit profile/config.json to change them. -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OmarSweiti/OmarSweiti/output/cards/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OmarSweiti/OmarSweiti/output/cards/header-light.svg">
+  <img src="https://raw.githubusercontent.com/OmarSweiti/OmarSweiti/output/cards/header-dark.svg" width="100%" alt="Omar Sweiti. Application Engineer, Full Stack Developer and QA Engineer in Amman, Jordan. My portrait and name, drawn in contribution squares.">
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=1200&color=3BC9DB&center=true&vCenter=true&width=620&lines=From+silicon+to+software;Full+stack+%C2%B7+web%2C+mobile+%26+backend;QA+%C2%B7+manual%2C+automated+%26+load+testing;Making+slow+systems+fast">
@@ -20,6 +27,14 @@ Freelance full stack, mobile & QA engineer
 ---
 
 ## About
+
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OmarSweiti/OmarSweiti/output/cards/about-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OmarSweiti/OmarSweiti/output/cards/about-light.svg">
+  <img src="https://raw.githubusercontent.com/OmarSweiti/OmarSweiti/output/cards/about-dark.svg" width="100%" alt="My career as a git log: Computer Engineering at the University of Jordan, EDA flows at Synopsys, load testing at Q-Pros, the Rawi mobile SDK at DataKite, and now hardware emulation at Synopsys, with freelance work as a parallel branch since January 2025.">
+</picture>
+</p>
 
 I'm a Computer Engineering graduate from the University of Jordan, now an **application engineer in
 hardware emulation at Synopsys**, through **Bridgz**. Emulation runs a chip design on dedicated hardware
@@ -47,6 +62,23 @@ Before this role I shipped Rawi's mobile SDK at **DataKite** and load-tested ent
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OmarSweiti/OmarSweiti/output/3d-contrib-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OmarSweiti/OmarSweiti/output/3d-contrib-light.svg">
   <img src="https://raw.githubusercontent.com/OmarSweiti/OmarSweiti/output/3d-contrib-dark.svg" width="100%" alt="3D calendar of my GitHub contributions over the past year, with a breakdown of commits, pull requests, issues, reviews, and repositories">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OmarSweiti/OmarSweiti/output/cards/stats-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OmarSweiti/OmarSweiti/output/cards/stats-light.svg">
+  <img src="https://raw.githubusercontent.com/OmarSweiti/OmarSweiti/output/cards/stats-dark.svg" width="49%" alt="Towers of blocks counting my contributions in the past year: total, commits, pull requests, issues and new repositories">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OmarSweiti/OmarSweiti/output/cards/languages-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OmarSweiti/OmarSweiti/output/cards/languages-light.svg">
+  <img src="https://raw.githubusercontent.com/OmarSweiti/OmarSweiti/output/cards/languages-dark.svg" width="49%" alt="A grid of 100 squares showing the share of each language in my public repositories">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OmarSweiti/OmarSweiti/output/cards/streak-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OmarSweiti/OmarSweiti/output/cards/streak-light.svg">
+  <img src="https://raw.githubusercontent.com/OmarSweiti/OmarSweiti/output/cards/streak-dark.svg" width="100%" alt="My contribution calendar for the past year with the longest streak lit up, and my total contributions, current streak and longest streak">
 </picture>
 
 <sub>Regenerated daily from my GitHub contribution history.</sub>
@@ -382,6 +414,14 @@ Behind the Rawi mobile SDK and its native Swift/Kotlin rewrite.
 
 <div align="center">
 
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OmarSweiti/OmarSweiti/output/cards/stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OmarSweiti/OmarSweiti/output/cards/stack-light.svg">
+  <img src="https://raw.githubusercontent.com/OmarSweiti/OmarSweiti/output/cards/stack-dark.svg" width="100%" alt="The tools I use most: TypeScript, React, Next.js, Node.js, NestJS, Spring Boot, Laravel, PostgreSQL, Swift, Kotlin, Docker, Linux, Playwright, Postman, JMeter and k6">
+</picture>
+</p>
+
 **Frontend & Mobile**
 
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
@@ -464,6 +504,29 @@ Behind the Rawi mobile SDK and its native Swift/Kotlin rewrite.
 
 ## Selected Work
 
+<p align="center">
+<a href="https://github.com/OmarSweiti/financial-transaction-monitor"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OmarSweiti/OmarSweiti/output/cards/project-financial-transaction-monitor-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OmarSweiti/OmarSweiti/output/cards/project-financial-transaction-monitor-light.svg">
+  <img src="https://raw.githubusercontent.com/OmarSweiti/OmarSweiti/output/cards/project-financial-transaction-monitor-dark.svg" width="49%" alt="financial-transaction-monitor: a transaction dashboard with a rules engine, in TypeScript">
+</picture></a>
+<a href="https://github.com/OmarSweiti/fullstack-capstone-project"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OmarSweiti/OmarSweiti/output/cards/project-giftlink-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OmarSweiti/OmarSweiti/output/cards/project-giftlink-light.svg">
+  <img src="https://raw.githubusercontent.com/OmarSweiti/OmarSweiti/output/cards/project-giftlink-dark.svg" width="49%" alt="GiftLink: a MERN platform for giving away and reusing household items">
+</picture></a>
+<a href="https://github.com/OmarSweiti/expressbookreview"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OmarSweiti/OmarSweiti/output/cards/project-expressbookreview-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OmarSweiti/OmarSweiti/output/cards/project-expressbookreview-light.svg">
+  <img src="https://raw.githubusercontent.com/OmarSweiti/OmarSweiti/output/cards/project-expressbookreview-dark.svg" width="49%" alt="expressbookreview: a book-review REST API with JWT sessions">
+</picture></a>
+<a href="https://omarsweiti.netlify.app/projects/supply-chain-management"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OmarSweiti/OmarSweiti/output/cards/project-supply-chain-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OmarSweiti/OmarSweiti/output/cards/project-supply-chain-light.svg">
+  <img src="https://raw.githubusercontent.com/OmarSweiti/OmarSweiti/output/cards/project-supply-chain-dark.svg" width="49%" alt="Supply Chain Management: a cross-platform Flutter app for suppliers, retailers and drivers">
+</picture></a>
+</p>
+
 **[financial-transaction-monitor](https://github.com/OmarSweiti/financial-transaction-monitor)** — Full-stack transaction monitoring dashboard. A NestJS + Prisma + PostgreSQL API with a rules-engine interceptor that forces any transaction over 5,000 into `PENDING_REVIEW` before persistence, paired with a Next.js 16 / React 19 frontend using TanStack Query and Recharts. Runs on Docker Compose with soft deletes, graceful shutdown hooks, and indexed query paths.
 `TypeScript` `NestJS` `Next.js` `Prisma` `PostgreSQL` `Docker`
 
@@ -504,10 +567,34 @@ and a [cross-platform supply-chain mobile app](https://omarsweiti.netlify.app/pr
 Open to freelance web, mobile, backend and QA projects, and happy to talk about hardware emulation,
 full-stack architecture, or making slow systems fast.
 
-[![Email](https://img.shields.io/badge/omarsweiti.work%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:omarsweiti.work@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-0B7285?style=for-the-badge&logo=googlechrome&logoColor=white)](https://omarsweiti.netlify.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/omar-sweiti-673709304/)
-[![Credly](https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/omar-alsweiti/badges)
+<p>
+<a href="mailto:omarsweiti.work@gmail.com"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OmarSweiti/OmarSweiti/output/cards/link-email-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OmarSweiti/OmarSweiti/output/cards/link-email-light.svg">
+  <img src="https://raw.githubusercontent.com/OmarSweiti/OmarSweiti/output/cards/link-email-dark.svg" width="23%" alt="Email me at omarsweiti.work@gmail.com">
+</picture></a>
+<a href="https://omarsweiti.netlify.app/"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OmarSweiti/OmarSweiti/output/cards/link-portfolio-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OmarSweiti/OmarSweiti/output/cards/link-portfolio-light.svg">
+  <img src="https://raw.githubusercontent.com/OmarSweiti/OmarSweiti/output/cards/link-portfolio-dark.svg" width="23%" alt="Portfolio">
+</picture></a>
+<a href="https://www.linkedin.com/in/omar-sweiti-673709304/"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OmarSweiti/OmarSweiti/output/cards/link-linkedin-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OmarSweiti/OmarSweiti/output/cards/link-linkedin-light.svg">
+  <img src="https://raw.githubusercontent.com/OmarSweiti/OmarSweiti/output/cards/link-linkedin-dark.svg" width="23%" alt="LinkedIn">
+</picture></a>
+<a href="https://www.credly.com/users/omar-alsweiti/badges"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OmarSweiti/OmarSweiti/output/cards/link-credly-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OmarSweiti/OmarSweiti/output/cards/link-credly-light.svg">
+  <img src="https://raw.githubusercontent.com/OmarSweiti/OmarSweiti/output/cards/link-credly-dark.svg" width="23%" alt="Credly badges">
+</picture></a>
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OmarSweiti/OmarSweiti/output/cards/footer-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OmarSweiti/OmarSweiti/output/cards/footer-light.svg">
+  <img src="https://raw.githubusercontent.com/OmarSweiti/OmarSweiti/output/cards/footer-dark.svg" width="100%" alt="git push origin main. Everything up-to-date.">
+</picture>
 
 </div>
 

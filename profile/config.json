@@ -1,0 +1,70 @@
+{
+  "username": "OmarSweiti",
+  "name": ["OMAR", "SWEITI"],
+  "role": "Application Engineer · Full Stack Developer · QA Engineer",
+  "location": "Amman, Jordan",
+  "portraitCrop": { "left": 105, "top": 92, "size": 228 },
+  "about": [
+    { "tag": "HEAD -> main", "message": "emulation application engineer at Synopsys, via Bridgz", "date": "Nov 2026" },
+    { "message": "ship Rawi's mobile SDK at DataKite, then rewrite it in Swift and Kotlin", "date": "Jun 2026" },
+    { "message": "load-test enterprise systems at Q-Pros", "date": "Mar 2026" },
+    { "message": "graduate: B.Sc. Computer Engineering, University of Jordan", "date": "Dec 2025" },
+    { "message": "run Linux and distributed compute for EDA flows at Synopsys", "date": "Feb 2025" },
+    { "branch": true, "tag": "freelance", "message": "full stack, mobile and QA work for clients", "date": "Jan 2025 - now" },
+    { "message": "init: Computer Engineering, University of Jordan", "date": "Oct 2021" }
+  ],
+  "stack": [
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "React", "icon": "react" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "NestJS", "icon": "nestjs" },
+    { "name": "Spring Boot", "icon": "springboot" },
+    { "name": "Laravel", "icon": "laravel" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "Swift", "icon": "swift" },
+    { "name": "Kotlin", "icon": "kotlin" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Linux", "icon": "linux" },
+    { "name": "Playwright", "icon": "playwright" },
+    { "name": "Postman", "icon": "postman" },
+    { "name": "JMeter", "icon": "apachejmeter" },
+    { "name": "k6", "icon": "k6" }
+  ],
+  "projects": [
+    {
+      "id": "financial-transaction-monitor",
+      "title": "financial-transaction-monitor",
+      "description": "Transaction dashboard whose rules engine holds anything over 5,000 for review before it is saved.",
+      "language": "TypeScript",
+      "tags": ["NestJS", "Next.js", "Prisma"]
+    },
+    {
+      "id": "giftlink",
+      "title": "GiftLink",
+      "description": "MERN platform that connects people giving away household items with people who can reuse them.",
+      "language": "JavaScript",
+      "tags": ["React", "Express", "MongoDB"]
+    },
+    {
+      "id": "expressbookreview",
+      "title": "expressbookreview",
+      "description": "Book-review REST API with JWT sessions and per-user review ownership enforced in middleware.",
+      "language": "JavaScript",
+      "tags": ["Node.js", "Express", "JWT"]
+    },
+    {
+      "id": "supply-chain",
+      "title": "Supply Chain Management",
+      "description": "Cross-platform app for suppliers, retailers and drivers: smart delivery routes and QR handover.",
+      "language": "Dart",
+      "tags": ["Flutter", "Node.js", "PostgreSQL"]
+    }
+  ],
+  "links": [
+    { "id": "email", "label": "Email", "icon": "gmail" },
+    { "id": "portfolio", "label": "Portfolio", "icon": "globe" },
+    { "id": "linkedin", "label": "LinkedIn", "icon": "linkedin" },
+    { "id": "credly", "label": "Credly", "icon": "credly" }
+  ]
+}

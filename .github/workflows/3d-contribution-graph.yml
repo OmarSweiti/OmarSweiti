@@ -1,4 +1,4 @@
-name: 3D contribution graph
+name: 3D contribution graph and profile cards
 
 on:
   schedule:
@@ -10,11 +10,13 @@ on:
     paths:
       - .github/workflows/3d-contribution-graph.yml
       - .github/3d-contrib/**
+      - profile/**
   # Builds without publishing, so dependency updates are checked before they merge.
   pull_request:
     paths:
       - .github/workflows/3d-contribution-graph.yml
       - .github/3d-contrib/**
+      - profile/**
 
 permissions: {}
 
@@ -52,10 +54,46 @@ jobs:
           if-no-files-found: error
           retention-days: 1
 
+  cards:
+    name: Draw cards
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    # Read-only, like the graph: npm packages never see a token that can write.
+    permissions:
+      contents: read
+    defaults:
+      run:
+        working-directory: profile
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 26
+
+      # The photo library is a dev dependency: the portrait is drawn locally and committed.
+      - run: npm ci --omit=dev --ignore-scripts
+
+      - name: Fetch public GitHub numbers
+        run: npm run fetch
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - run: npm run render
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: cards
+          path: profile/out/cards/*.svg
+          if-no-files-found: error
+          retention-days: 1
+
   publish:
     name: Publish to output branch
     if: github.event_name != 'pull_request'
-    needs: build
+    needs: [build, cards]
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:
@@ -68,13 +106,19 @@ jobs:
           name: 3d-contrib
           path: ${{ runner.temp }}/3d-contrib
 
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: cards
+          path: ${{ runner.temp }}/cards
+
       # A single force-pushed commit keeps generated images out of main's history.
       - name: Push SVGs to the output branch
         run: |
           git switch --orphan output
           cp "$RUNNER_TEMP"/3d-contrib/*.svg .
+          cp -r "$RUNNER_TEMP"/cards .
           git add --all
           git -c user.name="github-actions[bot]" \
               -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
-              commit --quiet --message "Regenerate 3D contribution graph"
+              commit --quiet --message "Regenerate 3D contribution graph and profile cards"
           git push --force origin output
