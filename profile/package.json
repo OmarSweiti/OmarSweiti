@@ -1,0 +1,22 @@
+{
+  "name": "profile-cards",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "fetch": "node fetch.mjs",
+    "render": "node render.mjs",
+    "portrait": "node portrait.mjs",
+    "preview": "node preview.mjs"
+  },
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "6.0.1",
+    "simple-icons": "16.42.0",
+    "subset-font": "2.10.0"
+  },
+  "devDependencies": {
+    "sharp": "0.35.6"
+  }
+}
